@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>llms.txt Working Group</title>
+  <meta name="description" content="Community-initiated working group publishing non-binding standards, tooling, and empirical reports for llms.txt across the web.">
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">llms.txt Working Group</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="https://github.com/llms-txt-wg/spec">Specification</a>
+        <a href="https://www.npmjs.com/package/@llms-txt-wg/validator">Validator</a>
+        <a href="https://github.com/llms-txt-wg/reports">Reports</a>
+        <a href="/llms.txt">llms.txt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Clear, non-binding standards for llms.txt</h1>
+          <p class="lead">
+            A community-initiated, community-driven working group publishing consolidated specifications, zero-dependency tooling, and empirical audits to support practical adoption of <code>llms.txt</code> across the web.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://github.com/llms-txt-wg/spec/blob/main/SPEC.md">Read Working Draft 1.0</a>
+            <a class="btn-quiet" href="/llms.txt">Open this site's llms.txt</a>
+          </div>
+          <p class="note">
+            Every document published by this organization is strictly informational and non-mandatory. Licensed under CC0 1.0 Universal.
+          </p>
+        </div>
+
+        <aside class="specimen" aria-label="Live llms.txt specimen">
+          <div class="specimen-bar" role="tablist" aria-label="Specimen view">
+            <button
+              class="tab is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-source"
+              id="tab-source"
+            >llms.txt source</button>
+            <button
+              class="tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-check"
+              id="tab-check"
+            >Validator output</button>
+          </div>
+          <div class="specimen-body">
+            <pre id="panel-source" role="tabpanel" aria-labelledby="tab-source"><code># llms.txt Working Group
+
+&gt; Community-initiated working group publishing
+&gt; non-binding standards, tooling, and reports.
+
+Base URL: https://llms-txt-wg.github.io/
+Last-Updated: 2026-12-22
+
+## Core Resources
+
+- [Specification](https://github.com/llms-txt-wg/spec/blob/main/SPEC.md): Consolidated Working Draft 1.0.
+- [Validator](https://github.com/llms-txt-wg/validator): Zero-dependency TypeScript CLI and library.
+- [Reports](https://github.com/llms-txt-wg/reports): Empirical audits of live endpoints.</code></pre>
+            <pre id="panel-check" role="tabpanel" aria-labelledby="tab-check" hidden><code>$ npx @llms-txt-wg/validator \
+    https://llms-txt-wg.github.io/llms.txt
+
+Target:  https://llms-txt-wg.github.io/llms.txt
+Level:   extended
+Summary: 3 section(s), 5 entry/entries
+PASS</code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Core work</h2>
+        <div class="work-list">
+          <article class="work-row">
+            <div class="work-title">
+              <h3><a href="https://github.com/llms-txt-wg/spec">Format specification</a></h3>
+              <span class="meta">Working Draft 1.0</span>
+            </div>
+            <p class="work-desc">
+              Synthesizes <code>llmstxt.org</code> v1 and v2/v2.1 (<code>Base URL:</code>, link relations, <code>## Optional</code> compatibility), ecosystem conventions such as <code>llms-full.txt</code> and <code>Accept: text/markdown</code>, and HTTP/security guidance using RFC 2119 keywords.
+            </p>
+          </article>
+
+          <article class="work-row">
+            <div class="work-title">
+              <h3><a href="https://github.com/llms-txt-wg/validator">Reference validator</a></h3>
+              <span class="meta">@llms-txt-wg/validator 0.1.1</span>
+            </div>
+            <div class="work-desc">
+              <p>
+                Zero-dependency TypeScript CLI and library for validating local files or live URLs against <code>core</code>, <code>recommended</code>, and <code>extended</code> conformance levels. Catches HTML fallback responses, missing descriptions, duplicate URLs, and invalid schemes.
+              </p>
+              <div class="cmd-bar">
+                <code id="install-cmd">npx @llms-txt-wg/validator https://example.com/llms.txt</code>
+                <button class="copy-btn" type="button" data-copy-target="install-cmd">Copy</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-row">
+            <div class="work-title">
+              <h3><a href="https://github.com/llms-txt-wg/reports">Empirical reports</a></h3>
+              <span class="meta">December 2026 audit</span>
+            </div>
+            <p class="work-desc">
+              Reproducible audits tracking real-world adoption, media types, file sizes, and common authoring errors across major developer and AI documentation sites. Every report ships with its script and raw JSON output.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>December 2026 audit snapshot</h2>
+          <a class="text-link" href="https://github.com/llms-txt-wg/reports/blob/main/2026-12-ecosystem-audit/REPORT.md">Read full report</a>
+        </div>
+        <p class="section-intro">
+          Out of 20 well-known developer, documentation, and AI endpoints audited on 2026-12-22, 16 returned HTTP 200 with a non-HTML body. None yet reached extended conformance.
+        </p>
+
+        <div class="proportion-block" aria-label="Conformance breakdown of 20 audited sites">
+          <div class="proportion-bar" role="img" aria-label="5 recommended, 11 core, 4 missing">
+            <span class="seg-rec" style="width: 25%"></span>
+            <span class="seg-core" style="width: 55%"></span>
+            <span class="seg-miss" style="width: 20%"></span>
+          </div>
+          <div class="proportion-legend">
+            <span><i class="dot dot-rec"></i>Recommended 5 (25%)</span>
+            <span><i class="dot dot-core"></i>Core only 11 (55%)</span>
+            <span><i class="dot dot-miss"></i>HTTP 404 4 (20%)</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="audit-table">
+            <thead>
+              <tr>
+                <th>Observation</th>
+                <th>Result</th>
+                <th>Sample detail</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Content-Type split</td>
+                <td>13 plain / 3 markdown</td>
+                <td><code>text/markdown</code> on Stripe, Cursor, and GitHub docs</td>
+              </tr>
+              <tr>
+                <td>Missing descriptions</td>
+                <td>10 of 16 live files</td>
+                <td>Most frequent gap preventing recommended conformance</td>
+              </tr>
+              <tr>
+                <td>Missing blockquote summary</td>
+                <td>6 of 16 live files</td>
+                <td>Omitted immediately after the H1 title</td>
+              </tr>
+              <tr>
+                <td>Largest live indexes</td>
+                <td>100 to 160 KB</td>
+                <td>Anthropic (923 entries), Stripe (485), Supabase (966)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>llms.txt Working Group</span>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="https://github.com/llms-txt-wg">GitHub</a>
+        <a href="https://www.npmjs.com/package/@llms-txt-wg/validator">npm</a>
+        <a href="https://github.com/llms-txt-wg/spec/blob/main/LICENSE">CC0 1.0</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const panels = {
+      'tab-source': document.getElementById('panel-source'),
+      'tab-check': document.getElementById('panel-check')
+    };
+
+    for (const tab of tabs) {
+      tab.addEventListener('click', () => {
+        for (const t of tabs) {
+          const active = t === tab;
+          t.classList.toggle('is-active', active);
+          t.setAttribute('aria-selected', String(active));
+          panels[t.id].hidden = !active;
+        }
+      });
+    }
+
+    const copyBtn = document.querySelector('[data-copy-target]');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const el = document.getElementById(copyBtn.getAttribute('data-copy-target'));
+        if (!el) return;
+        try {
+          await navigator.clipboard.writeText(el.textContent.trim());
+          copyBtn.textContent = 'Copied';
+          setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1600);
+        } catch {
+          copyBtn.textContent = 'Select manually';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
