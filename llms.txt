@@ -1,0 +1,22 @@
+# llms.txt Working Group
+
+> Community-initiated, community-driven working group publishing non-binding standards, zero-dependency tooling, and empirical reports for llms.txt across the web.
+
+Base URL: https://llms-txt-wg.github.io/
+Last-Updated: 2026-12-22
+
+All resources published by this organization are strictly non-mandatory and licensed under CC0 1.0 Universal.
+
+## Core Resources
+
+- [Format Specification](https://github.com/llms-txt-wg/spec/blob/main/SPEC.md): Consolidated Working Draft 1.0 synthesizing llmstxt.org v1 and v2/v2.1, ecosystem extensions, and RFC 2119 HTTP/security guidance.
+- [Reference Validator](https://github.com/llms-txt-wg/validator): Zero-dependency TypeScript CLI and library (`@llms-txt-wg/validator`) for validating local files and live URLs.
+- [Empirical Reports](https://github.com/llms-txt-wg/reports): Reproducible audits tracking real-world adoption, media types, and common authoring gaps.
+
+## Latest Report
+
+- [December 2026 Ecosystem Audit](https://github.com/llms-txt-wg/reports/blob/main/2026-12-ecosystem-audit/REPORT.md): Live audit of 20 developer, documentation, and AI endpoints with raw JSON data and script.
+
+## Organization
+
+- [GitHub Organization](https://github.com/llms-txt-wg): All working group repositories and profile README.
