@@ -1,0 +1,22 @@
+name: Validate llms.txt
+
+on:
+  push:
+    branches: [main]
+    paths: ["llms.txt", ".github/workflows/validate-llms.yml"]
+  pull_request:
+    paths: ["llms.txt"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: llms-txt-wg/validator@main
+        with:
+          target: llms.txt
+          level: extended
+          strict: "true"
