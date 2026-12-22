@@ -204,17 +204,22 @@ function applyLanguage(code) {
     }
   }
 
-  const sel = document.getElementById("lang-select");
-  if (sel && sel.value !== code) sel.value = code;
+  for (const btn of document.querySelectorAll(".lang-btn")) {
+    const active = btn.getAttribute("data-lang") === code;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  }
   localStorage.setItem("llms-txt-wg-lang", code);
   window.__currentLangDict = dict;
 }
 
-const langSelect = document.getElementById("lang-select");
 const initial = detectLanguage();
 applyLanguage(initial);
-if (langSelect) {
-  langSelect.addEventListener("change", () => applyLanguage(langSelect.value));
+for (const btn of document.querySelectorAll(".lang-btn")) {
+  btn.addEventListener("click", () => {
+    const lang = btn.getAttribute("data-lang");
+    if (lang) applyLanguage(lang);
+  });
 }
 
 const tabs = document.querySelectorAll(".tab");
