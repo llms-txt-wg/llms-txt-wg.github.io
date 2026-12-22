@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://llms-txt-wg.github.io/sitemap.xml
